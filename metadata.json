@@ -1,0 +1,7 @@
+{
+  "name": "Aviation AI Assistant",
+  "description": "An AI-powered chatbot for all things aviation. Ask questions, generate and edit aviation-themed images, and create stunning videos from text or image prompts.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
